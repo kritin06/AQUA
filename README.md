@@ -1,4 +1,4 @@
-### AQUA Projects Portfolio
+# AQUA Projects Portfolio
 
 This repository serves as a central hub for the AQUA projects spanning macro-driven portfolio allocation, options analytics, and market risk forecasting.
 
@@ -8,19 +8,22 @@ These projects explore applications of quantitative finance, machine learning, s
 
 ## Repository Links
 
-| AQUA Project 1 | Macro-Factor Driven Sector Allocation | [Open](https://github.com/kritin06/AQUA_Project_1) |
-| AQUA Project 2 | Options Dashboard | [Open](https://github.com/kritin06/AQUA_Project_2) |
-| AQUA Project 3 | VaR Forecasting | [Open](https://github.com/kritin06/AQUA_Project_3) |
+| AQUA Project 1 | Macro-Factor Driven Sector Allocation | [Open](https://github.com/kritin06/AQUA_Project_1) 
+
+| AQUA Project 2 | Options Dashboard | [Open](https://github.com/kritin06/AQUA_Project_2) 
+
+| AQUA Project 3 | VaR Forecasting | [Open](https://github.com/kritin06/AQUA_Project_3) 
+
 
 ## Project 1: Macro-Factor Driven Sector Allocation
 
 Repository: https://github.com/kritin06/AQUA_Project_1
 
-# Objective 
+### Objective 
 
 Build a macro-driven sector allocation framework for Indian equities by combining market regime detection with macroeconomic sensitivities.
 
-# Key Features : 
+### Key Features : 
 
 - Hidden Markov Model (HMM) based market regime detection
 - VECM and FEVD based macro-factor analysis
@@ -29,7 +32,7 @@ Build a macro-driven sector allocation framework for Indian equities by combinin
 - Macro shock adjustments
 - Trade signal generation
 
-# Methodology : 
+### Methodology : 
 
 1. Detect market regimes (Bullish / Bearish / Sideways)
 2. Estimate macro sensitivities using:
@@ -44,11 +47,11 @@ Build a macro-driven sector allocation framework for Indian equities by combinin
 
 Repository: https://github.com/kritin06/AQUA_Project_2
 
-# Objective
+### Objective
 
 Build an interactive dashboard for options market analysis and visualization.
 
-# Key Features
+### Key Features
 
 - Options chain visualization
 - Interactive analytics dashboard
@@ -61,11 +64,11 @@ Build an interactive dashboard for options market analysis and visualization.
 
 Repository: https://github.com/kritin06/AQUA_Project_3
 
-# Objective
+### Objective
 
 Develop a Value-at-Risk forecasting framework for market risk estimation.
 
-# Key Features
+### Key Features
 
 - VaR estimation models
 - Risk forecasting pipeline
